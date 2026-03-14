@@ -1,0 +1,21 @@
+Skill 1 - Git Version Control Notes
+
+This project demonstrates:
+1. Initializing a Git repository
+2. Adding files to staging
+3. Committing changes
+4. Creating branches
+5. Merging branches
+
+Sample Commands:
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch feature-update
+git branch bug-fix
+git checkout feature-update
+git add .
+git commit -m "Feature update"
+git checkout main
+git merge feature-update
